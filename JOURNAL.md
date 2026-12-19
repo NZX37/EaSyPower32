@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 2 | 32.5h | 11 |
+| Week 1 | Tier 2 | 31.5h | 11 |
 
 ## Contents
 
@@ -182,7 +182,7 @@ I also regenerated all the drill and gerber files since some were missing last t
 
 ### 2026-11-23: # PCB
 
-**2h**
+**1h**
 
 # PCB
 ## quick fixes
