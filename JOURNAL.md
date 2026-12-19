@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 2 | 31.2h | 11 |
+| Week 1 | Tier 2 | 30.7h | 11 |
 
 ## Contents
 
@@ -194,7 +194,7 @@ I also added the silkscreen on both rows to show the pinouts of the headers. (My
 
 ### 2026-11-23: # Ordering
 
-**2h**
+**1.5h**
 
 # Ordering
 ## gerber export
