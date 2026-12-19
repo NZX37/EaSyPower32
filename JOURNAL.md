@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 2 | 31.5h | 11 |
+| Week 1 | Tier 2 | 31.2h | 11 |
 
 ## Contents
 
@@ -211,7 +211,7 @@ But as you can see, the routes are gone for some reason?
 
 ### 2026-11-23: # Fixes and finally ordering!!
 
-**1.5h**
+**1.2h**
 
 # Fixes and finally ordering!!
 
