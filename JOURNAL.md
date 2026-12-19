@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 2 | 30.7h | 11 |
+| Week 1 | Tier 2 | 32.5h | 11 |
 
 ## Contents
 
@@ -252,7 +252,7 @@ I cant upload video for some reason
 
 ### 2026-12-19: #soldering and test!
 
-**1.2h**
+**3h**
 
 #soldering and test!
 ## Pin headers
