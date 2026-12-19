@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 2 | 32.2h | 11 |
+| Week 1 | Tier 2 | 32h | 11 |
 
 ## Contents
 
@@ -229,7 +229,7 @@ Now I just need to hope and pray. I also had to settle the reimbursement.
 
 ### 2026-12-12: # Package arrival
 
-**1h**
+**0.8h**
 
 # Package arrival
 ## initial visual checks
